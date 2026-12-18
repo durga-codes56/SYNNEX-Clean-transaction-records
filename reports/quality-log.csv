@@ -1,0 +1,9 @@
+metric,value
+input_rows,525
+exact_duplicate_rows_removed,25
+rows_after_exact_deduplication,500
+invalid_date_rows_after_deduplication,10
+missing_unit_price_rows_after_deduplication,8
+rows_quarantined_unique,17
+accepted_clean_rows,483
+reconciliation_total,525
