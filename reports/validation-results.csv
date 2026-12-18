@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"1 accepted row; sales_amount=20.00; category=Home; 0 quarantined","accepted=1; sales_amount=20.00; category=Home; quarantine=0",PASS,"Executed clean_dataframe() on one valid row; output assertions checked."
+T02,Missing or empty input,"Reject empty input with ValueError: Input dataset is empty","ValueError: Input dataset is empty",PASS,"Executed clean_dataframe() with an empty DataFrame; exception captured."
+T03,Constraint violation,"Reject returned value outside {0,1} with ValueError","ValueError: Constraint violation: returned must be 0 or 1",PASS,"Executed clean_dataframe() with returned=2; exception captured."
