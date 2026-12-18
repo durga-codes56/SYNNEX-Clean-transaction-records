@@ -5,12 +5,12 @@ A reproducible data-cleaning project for a **fictional retail profitability prac
 
 ## Project deliverables
 - `clean_transactions.py` — Python/Pandas cleaning workflow.
-- `data/retail-sales-raw.csv` — supplied original dataset.
-- `data/retail-sales-clean.csv` — accepted cleaned records.
-- `data/quarantine-records.csv` — deduplicated rows excluded for invalid dates and/or missing prices.
+- `data/project-data.zip` — contains the supplied original CSV, cleaned CSV, quarantined CSV, and supplied data dictionary.
 - `reports/quality-log.csv` — row-count reconciliation and issue counts.
 - `reports/validation-results.csv` — three executed validation cases.
 - `reports/cleaning-report.md` — findings, decisions, and limitations.
+
+Extract `data/project-data.zip` into the project root before running the script. The archive contains `retail-sales-raw.csv`, `retail-sales-clean.csv`, `quarantine-records.csv`, and `data-dictionary.xlsx`.
 
 ## Results
 | Measure | Records |
@@ -40,8 +40,9 @@ The 17 quarantined rows comprise 10 invalid-date rows and 8 missing-price rows, 
 Requirements: Python 3.10+ and pandas.
 
 ```bash
+# Extract data/project-data.zip into the project root first.
 python -m pip install pandas
-python clean_transactions.py --input data/retail-sales-raw.csv --output-dir outputs
+python clean_transactions.py --input retail-sales-raw.csv --output-dir outputs
 ```
 
 The script writes the clean CSV, quarantine CSV, and quality log to the selected output directory. It does not modify the raw input.
@@ -66,9 +67,7 @@ See `reports/validation-results.csv` for expected/observed results and evidence.
 ├── README.md
 ├── clean_transactions.py
 ├── data/
-│   ├── retail-sales-raw.csv
-│   ├── retail-sales-clean.csv
-│   └── quarantine-records.csv
+│   └── project-data.zip
 └── reports/
     ├── cleaning-report.md
     ├── quality-log.csv
